@@ -24,7 +24,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DOCS = os.path.join(ROOT, "docs")
 FIG = os.path.join(DOCS, "figures")
 DIAG = os.path.join(DOCS, "diagrams")
-LOGO = r"D:\document-scanner\assets\images\comsats-logo.png"
+LOGO = os.path.join(DOCS, "assets", "comsats-logo.png")
 OUT_DOCX = os.path.join(DOCS, "StudySegment-Project-Report.docx")
 OUT_PDF = os.path.join(DOCS, "StudySegment-Project-Report.pdf")
 
